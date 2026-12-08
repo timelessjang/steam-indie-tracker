@@ -1,48 +1,143 @@
 {
-  "generated_at": "2026-12-02T07:32:31Z",
-  "week_of": "2026-12-02",
-  "release_window_start": "2026-11-25",
-  "release_window_end": "2026-12-02",
+  "generated_at": "2026-12-08T21:44:10Z",
+  "week_of": "2026-12-08",
+  "release_window_start": "2026-12-01",
+  "release_window_end": "2026-12-08",
   "total_checked": 90,
-  "total_indie": 1,
+  "total_indie": 4,
   "used_ai": false,
   "scope": "this_week_hot_indie_only",
   "excluded": "AAA and large-publisher games",
   "trend_summary": [
     [
-      "独立新品综合热",
+      "自动化与经营模拟",
+      3
+    ],
+    [
+      "高强度动作变体",
       1
     ]
   ],
   "games": [
     {
-      "appid": 3224600,
-      "name": "Am I Nima",
-      "url": "https://store.steampowered.com/app/3224600/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
-      "short_description": "Am I Nima is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-      "developer": "HO! Games",
-      "publisher": "HO! Games, Outersloth",
+      "appid": 5275590,
+      "name": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "short_description": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+      "developer": "Skyturns",
+      "publisher": "Skyturns",
       "genres": [
-        "Adventure",
-        "Indie"
+        "Indie",
+        "Simulation",
+        "Early Access"
       ],
       "top_tags": [],
-      "release_date": "Nov 27, 2026",
-      "price": "$16.19",
+      "release_date": "Dec 4, 2026",
+      "price": "$19.99",
       "rank": null,
       "source": "popular_new,top_sellers,trending",
-      "heat_score": 307,
+      "heat_score": 440,
       "indie_confidence": "high",
       "indie_reason": "Steam marks it as Indie and no large publisher matched",
       "analysis": {
         "gameplay_tags": [
-          "Adventure",
-          "Indie"
+          "模拟"
         ],
-        "hook": "Am I Nima is a psychological-horror game where you must convince your mom that you really...",
-        "formula": "Adventure + Indie",
-        "trend_category": "独立新品综合热"
+        "hook": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, haul...",
+        "formula": "模拟",
+        "trend_category": "自动化与经营模拟"
+      }
+    },
+    {
+      "appid": 1752080,
+      "name": "HUNGER",
+      "url": "https://store.steampowered.com/app/1752080/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+      "short_description": "HUNGER throws you into the chaos of plague-ravaged Napoleonic Europe. This multiplayer extraction RPG blends brutal melee and ranged combat with deep long term character progression, questing and crafting. Scavenge for resources, battle unspeakable horrors, and outlast rival Living.",
+      "developer": "GOOD FUN CORP",
+      "publisher": "GOOD FUN CORP",
+      "genres": [
+        "Action",
+        "RPG",
+        "Early Access"
+      ],
+      "top_tags": [],
+      "release_date": "Dec 3, 2026",
+      "price": "$35.95",
+      "rank": null,
+      "source": "popular_new,top_sellers,trending",
+      "heat_score": 418,
+      "indie_confidence": "medium",
+      "indie_reason": "small publisher with indie-range price",
+      "analysis": {
+        "gameplay_tags": [
+          "Action",
+          "RPG",
+          "Early Access"
+        ],
+        "hook": "HUNGER throws you into the chaos of plague-ravaged Napoleonic Europe. This multiplayer ex...",
+        "formula": "Action + RPG + Early Access",
+        "trend_category": "高强度动作变体"
+      }
+    },
+    {
+      "appid": 2870790,
+      "name": "Dumpster Gang",
+      "url": "https://store.steampowered.com/app/2870790/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
+      "short_description": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
+      "developer": "Coyote House Games",
+      "publisher": "Curve Games",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "top_tags": [],
+      "release_date": "Dec 3, 2026",
+      "price": "$8.49",
+      "rank": null,
+      "source": "popular_new,top_sellers,trending",
+      "heat_score": 323,
+      "indie_confidence": "high",
+      "indie_reason": "Steam marks it as Indie and no large publisher matched",
+      "analysis": {
+        "gameplay_tags": [
+          "模拟"
+        ],
+        "hook": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Com...",
+        "formula": "模拟",
+        "trend_category": "自动化与经营模拟"
+      }
+    },
+    {
+      "appid": 5279840,
+      "name": "SCRAPSCRAP",
+      "url": "https://store.steampowered.com/app/5279840/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796736025",
+      "short_description": "You're a robot that was left behind to clean up all of humanity's trash. Break down trash piece by piece and recycle them into tools, upgrades and a whole crew of helper bots. Stack up all the trash and restore the planet in this physics-driven incremental game. Play solo or invite up to 2 friends.",
+      "developer": "Maison Bap",
+      "publisher": "Maison Bap",
+      "genres": [
+        "Simulation"
+      ],
+      "top_tags": [],
+      "release_date": "Dec 1, 2026",
+      "price": "$6.39",
+      "rank": null,
+      "source": "popular_new,top_sellers,trending",
+      "heat_score": 289,
+      "indie_confidence": "medium",
+      "indie_reason": "small publisher with indie-range price",
+      "analysis": {
+        "gameplay_tags": [
+          "模拟"
+        ],
+        "hook": "You're a robot that was left behind to clean up all of humanity's trash. Break down trash...",
+        "formula": "模拟",
+        "trend_category": "自动化与经营模拟"
       }
     }
   ]
