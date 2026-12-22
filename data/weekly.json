@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-16T04:39:27Z",
-  "week_of": "2026-12-16",
-  "release_window_start": "2026-12-09",
-  "release_window_end": "2026-12-16",
+  "generated_at": "2026-12-22T17:23:06Z",
+  "week_of": "2026-12-22",
+  "release_window_start": "2026-12-15",
+  "release_window_end": "2026-12-22",
   "total_checked": 90,
-  "total_indie": 2,
+  "total_indie": 1,
   "used_ai": false,
   "scope": "this_week_hot_indie_only",
   "excluded": "AAA and large-publisher games",
   "trend_summary": [
     [
       "策略解谜混合",
-      1
-    ],
-    [
-      "自动化与经营模拟",
       1
     ]
   ],
@@ -34,9 +30,9 @@
       "top_tags": [],
       "release_date": "Dec 15, 2026",
       "price": "$19.00",
-      "rank": null,
-      "source": "popular_new,top_sellers,trending",
-      "heat_score": 411,
+      "rank": 6,
+      "source": "weekly_top_sellers,popular_new,top_sellers,trending",
+      "heat_score": 660,
       "indie_confidence": "medium",
       "indie_reason": "small publisher with indie-range price",
       "analysis": {
@@ -46,36 +42,6 @@
         "hook": "Defilade is an ambitious real-time strategy game that brings a never-before-seen smart AI...",
         "formula": "策略",
         "trend_category": "策略解谜混合"
-      }
-    },
-    {
-      "appid": 3797790,
-      "name": "Abyssal Lapidary",
-      "url": "https://store.steampowered.com/app/3797790/",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797241545",
-      "short_description": "A gothic management sim set in a Victorian-inspired underground metropolis. Appraise raw ores, cut exquisite gems, and craft unique jewellery for strange clients. Some stones are worth a fortune. Others stare back.",
-      "developer": "Light Worm",
-      "publisher": "XD",
-      "genres": [
-        "Indie",
-        "RPG",
-        "Simulation"
-      ],
-      "top_tags": [],
-      "release_date": "Dec 9, 2026",
-      "price": "$15.83",
-      "rank": null,
-      "source": "popular_new,top_sellers,trending",
-      "heat_score": 371,
-      "indie_confidence": "high",
-      "indie_reason": "Steam marks it as Indie and no large publisher matched",
-      "analysis": {
-        "gameplay_tags": [
-          "模拟"
-        ],
-        "hook": "A gothic management sim set in a Victorian-inspired underground metropolis. Appraise raw...",
-        "formula": "模拟",
-        "trend_category": "自动化与经营模拟"
       }
     }
   ]
